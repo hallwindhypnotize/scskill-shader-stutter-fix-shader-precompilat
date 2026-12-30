@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hallwindhypnotize.github.io/scskill-shader-stutter-fix-shader-precompilat/sitemap.xml
